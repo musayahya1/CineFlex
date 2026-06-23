@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineFlex - Stream Movies</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">CineFlex</div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search movies, genres...">
+            <button id="search-btn">Search</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero-banner">
+        <div class="hero-content">
+            <h1 id="hero-title">Featured Movie</h1>
+            <p id="hero-desc">Experience the ultimate cinematic journey right from your screen.</p>
+            <button class="play-btn">▶ Play Now</button>
+        </div>
+    </section>
+
+    <!-- Categories & Movie Grid -->
+    <main class="container">
+        <section class="category">
+            <h2>Trending Now</h2>
+            <div class="movie-grid" id="trending-grid"></div>
+        </section>
+
+        <section class="category">
+            <h2>Action & Adventure</h2>
+            <div class="movie-grid" id="action-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
